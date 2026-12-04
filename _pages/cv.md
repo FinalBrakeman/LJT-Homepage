@@ -39,7 +39,7 @@ redirect_from:
 
 ### 2025
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). First author. Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. arXiv.
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). First author. Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. arXiv. GitHub code repository available.
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025). First author. Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. arXiv. Code repository: Vision4Chart.
 
 ### 2024
