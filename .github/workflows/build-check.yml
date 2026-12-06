@@ -1,0 +1,41 @@
+name: Final build check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1.328.0
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+          cache-version: 0
+      - name: Build with Jekyll
+        run: bundle exec jekyll build --baseurl "/LJT-Homepage"
+        env:
+          JEKYLL_ENV: production
+      - name: Verify rendered content
+        run: |
+          set -e
+          grep -q "Junteng Liu" _site/index.html
+          grep -q "SynLogic" _site/index.html
+          grep -q "On the Perception Bottleneck of VLMs for Chart Understanding" _site/index.html
+          grep -q "On the Universal Truthfulness Hyperplane Inside LLMs" _site/index.html
+          grep -q "In-Context Sharpness as Alerts" _site/index.html
+          grep -q "C-Eval" _site/index.html
+          grep -q "Composing Parameter-Efficient Modules with Arithmetic Operations" _site/index.html
+          grep -q "jliugi@connect.ust.hk" _site/index.html
+          grep -q "Vicent0205" _site/index.html
+          grep -q "junteng88716710" _site/index.html
+          if grep -q "Your Name" _site/index.html; then echo "Placeholder found"; exit 1; fi
+          grep -q "SynLogic" _site/publications/index.html
+          grep -q "C-Eval" _site/publications/index.html
+          grep -q "Hong Kong University of Science and Technology" _site/cv/index.html
+          grep -q "MINIMAX" _site/cv/index.html
+          test -f _site/publication/2025-01-01-synlogic.html || test -f _site/publication/2025-01-01-synlogic/index.html
+          echo "All final checks passed"
